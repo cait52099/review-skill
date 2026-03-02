@@ -1,0 +1,267 @@
+{
+  "skill_name": "",
+  "skill_path": "C:\\Users\\hcai\\.claude\\skills\\review-skill",
+  "scan_time": "2026-03-02T16:35:53.227258",
+  "agent_dirs_scanned": [
+    "C:\\Users\\hcai\\.claude\\agents"
+  ],
+  "total_agent_files": 26,
+  "total_findings": 26,
+  "findings": [
+    {
+      "id": "AGENT-FM-1",
+      "type": "agent_frontmatter_valid",
+      "severity": "info",
+      "file": "C:\\Users\\hcai\\.claude\\agents\\deep-executor.md",
+      "reason": "Unknown",
+      "line_range": "1-4",
+      "status": "PASS"
+    },
+    {
+      "id": "AGENT-FM-2",
+      "type": "agent_frontmatter_valid",
+      "severity": "info",
+      "file": "C:\\Users\\hcai\\.claude\\agents\\build-fixer.md",
+      "reason": "Unknown",
+      "line_range": "1-4",
+      "status": "PASS"
+    },
+    {
+      "id": "AGENT-FM-3",
+      "type": "agent_frontmatter_valid",
+      "severity": "info",
+      "file": "C:\\Users\\hcai\\.claude\\agents\\architect.md",
+      "reason": "Unknown",
+      "line_range": "1-5",
+      "status": "PASS"
+    },
+    {
+      "id": "AGENT-FM-4",
+      "type": "agent_frontmatter_valid",
+      "severity": "info",
+      "file": "C:\\Users\\hcai\\.claude\\agents\\designer.md",
+      "reason": "Unknown",
+      "line_range": "1-4",
+      "status": "PASS"
+    },
+    {
+      "id": "AGENT-FM-5",
+      "type": "agent_frontmatter_valid",
+      "severity": "info",
+      "file": "C:\\Users\\hcai\\.claude\\agents\\debugger.md",
+      "reason": "Unknown",
+      "line_range": "1-4",
+      "status": "PASS"
+    },
+    {
+      "id": "AGENT-FM-6",
+      "type": "agent_frontmatter_valid",
+      "severity": "info",
+      "file": "C:\\Users\\hcai\\.claude\\agents\\code-reviewer.md",
+      "reason": "Unknown",
+      "line_range": "1-5",
+      "status": "PASS"
+    },
+    {
+      "id": "AGENT-FM-7",
+      "type": "agent_frontmatter_valid",
+      "severity": "info",
+      "file": "C:\\Users\\hcai\\.claude\\agents\\rt-competition.md",
+      "reason": "Unknown",
+      "line_range": "1-3",
+      "status": "PASS"
+    },
+    {
+      "id": "AGENT-FM-8",
+      "type": "agent_frontmatter_valid",
+      "severity": "info",
+      "file": "C:\\Users\\hcai\\.claude\\agents\\code-simplifier.md",
+      "reason": "Unknown",
+      "line_range": "1-4",
+      "status": "PASS"
+    },
+    {
+      "id": "AGENT-FM-9",
+      "type": "agent_frontmatter_valid",
+      "severity": "info",
+      "file": "C:\\Users\\hcai\\.claude\\agents\\git-master.md",
+      "reason": "Unknown",
+      "line_range": "1-4",
+      "status": "PASS"
+    },
+    {
+      "id": "AGENT-FM-10",
+      "type": "agent_frontmatter_valid",
+      "severity": "info",
+      "file": "C:\\Users\\hcai\\.claude\\agents\\planner.md",
+      "reason": "Unknown",
+      "line_range": "1-4",
+      "status": "PASS"
+    },
+    {
+      "id": "AGENT-FM-11",
+      "type": "agent_frontmatter_valid",
+      "severity": "info",
+      "file": "C:\\Users\\hcai\\.claude\\agents\\rt-market.md",
+      "reason": "Unknown",
+      "line_range": "1-3",
+      "status": "PASS"
+    },
+    {
+      "id": "AGENT-FM-12",
+      "type": "agent_frontmatter_valid",
+      "severity": "info",
+      "file": "C:\\Users\\hcai\\.claude\\agents\\rt-tech.md",
+      "reason": "Unknown",
+      "line_range": "1-3",
+      "status": "PASS"
+    },
+    {
+      "id": "AGENT-FM-13",
+      "type": "agent_frontmatter_valid",
+      "severity": "info",
+      "file": "C:\\Users\\hcai\\.claude\\agents\\writer.md",
+      "reason": "Unknown",
+      "line_range": "1-4",
+      "status": "PASS"
+    },
+    {
+      "id": "AGENT-FM-14",
+      "type": "agent_frontmatter_valid",
+      "severity": "info",
+      "file": "C:\\Users\\hcai\\.claude\\agents\\analyst.md",
+      "reason": "Unknown",
+      "line_range": "1-5",
+      "status": "PASS"
+    },
+    {
+      "id": "AGENT-FM-15",
+      "type": "agent_frontmatter_valid",
+      "severity": "info",
+      "file": "C:\\Users\\hcai\\.claude\\agents\\critic.md",
+      "reason": "Unknown",
+      "line_range": "1-5",
+      "status": "PASS"
+    },
+    {
+      "id": "AGENT-FM-16",
+      "type": "agent_frontmatter_valid",
+      "severity": "info",
+      "file": "C:\\Users\\hcai\\.claude\\agents\\rt-delivery.md",
+      "reason": "Unknown",
+      "line_range": "1-3",
+      "status": "PASS"
+    },
+    {
+      "id": "AGENT-FM-17",
+      "type": "agent_frontmatter_valid",
+      "severity": "info",
+      "file": "C:\\Users\\hcai\\.claude\\agents\\scientist.md",
+      "reason": "Unknown",
+      "line_range": "1-5",
+      "status": "PASS"
+    },
+    {
+      "id": "AGENT-FM-18",
+      "type": "agent_frontmatter_valid",
+      "severity": "info",
+      "file": "C:\\Users\\hcai\\.claude\\agents\\explore.md",
+      "reason": "Unknown",
+      "line_range": "1-5",
+      "status": "PASS"
+    },
+    {
+      "id": "AGENT-FM-19",
+      "type": "agent_frontmatter_valid",
+      "severity": "info",
+      "file": "C:\\Users\\hcai\\.claude\\agents\\verifier.md",
+      "reason": "Unknown",
+      "line_range": "1-4",
+      "status": "PASS"
+    },
+    {
+      "id": "AGENT-FM-20",
+      "type": "agent_frontmatter_valid",
+      "severity": "info",
+      "file": "C:\\Users\\hcai\\.claude\\agents\\security-reviewer.md",
+      "reason": "Unknown",
+      "line_range": "1-5",
+      "status": "PASS"
+    },
+    {
+      "id": "AGENT-FM-21",
+      "type": "agent_frontmatter_valid",
+      "severity": "info",
+      "file": "C:\\Users\\hcai\\.claude\\agents\\rt-risk.md",
+      "reason": "Unknown",
+      "line_range": "1-3",
+      "status": "PASS"
+    },
+    {
+      "id": "AGENT-FM-22",
+      "type": "agent_frontmatter_valid",
+      "severity": "info",
+      "file": "C:\\Users\\hcai\\.claude\\agents\\document-specialist.md",
+      "reason": "Unknown",
+      "line_range": "1-5",
+      "status": "PASS"
+    },
+    {
+      "id": "AGENT-FM-23",
+      "type": "agent_frontmatter_valid",
+      "severity": "info",
+      "file": "C:\\Users\\hcai\\.claude\\agents\\test-engineer.md",
+      "reason": "Unknown",
+      "line_range": "1-4",
+      "status": "PASS"
+    },
+    {
+      "id": "AGENT-FM-24",
+      "type": "agent_frontmatter_valid",
+      "severity": "info",
+      "file": "C:\\Users\\hcai\\.claude\\agents\\qa-tester.md",
+      "reason": "Unknown",
+      "line_range": "1-4",
+      "status": "PASS"
+    },
+    {
+      "id": "AGENT-FM-25",
+      "type": "agent_frontmatter_valid",
+      "severity": "info",
+      "file": "C:\\Users\\hcai\\.claude\\agents\\executor.md",
+      "reason": "Unknown",
+      "line_range": "1-4",
+      "status": "PASS"
+    },
+    {
+      "id": "AGENT-FM-26",
+      "type": "agent_frontmatter_valid",
+      "severity": "info",
+      "file": "C:\\Users\\hcai\\.claude\\agents\\quality-reviewer.md",
+      "reason": "Unknown",
+      "line_range": "1-4",
+      "status": "PASS"
+    }
+  ],
+  "summary": {
+    "valid_agents": 26,
+    "invalid_agents": 0,
+    "warnings": 0,
+    "referenced_agents": [
+      "Task(subagent_type=\"xxx\", ...)",
+      "oh-my-claudecode",
+      "external-context",
+      "release",
+      "note",
+      "learn-about-omc",
+      "ralph-init",
+      "xxx",
+      "omc-teams",
+      "review",
+      "ralplan",
+      "Task(subagent_type=\"rt-tech\", ...)",
+      "plan"
+    ]
+  },
+  "status": "PASS"
+}

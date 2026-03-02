@@ -1,0 +1,220 @@
+{
+  "skill_name": "review-skill",
+  "skill_path": "/Users/caihongwei/.claude/skills/review-skill",
+  "scan_time": "2026-03-02T21:49:43.218316",
+  "excludes_used": [
+    ".cache",
+    "temp",
+    ".git",
+    "trace",
+    "__pycache__",
+    ".env",
+    "test",
+    ".venv",
+    "audit_reports",
+    "logs",
+    "venv",
+    "node_modules",
+    "audits",
+    "tmp"
+  ],
+  "files": [
+    {
+      "path": "/Users/caihongwei/.claude/skills/review-skill/SKILL.md",
+      "size": 8140,
+      "mtime": "2026-03-02T14:25:14",
+      "mtime_unix": 1772432714.0,
+      "is_binary": false,
+      "summary": "---\nname: review-skill\ndescription: Read-only audit tool for Claude Code skills - generates structured audit reports with findings, fix suggestions, and evidence packages (v0.31: with Recommendations Gate)\nargument-hint: \"<skill-name|skill-path> [--deep]\"\ndisable-model-invocation: true\nallowed-tools: Read, Grep, Glob, Bash\n# Bash Usage: Only used to run Python scripts in scripts/ directory. Commands are whitelisted:\n#   python scripts/scan_skill.py, python scripts/static_checks.py, python script...",
+      "relative_path": "SKILL.md"
+    },
+    {
+      "path": "/Users/caihongwei/.claude/skills/review-skill/test_fixtures/broken_agents/bad-agent.md",
+      "size": 180,
+      "mtime": "2026-03-02T17:03:38",
+      "mtime_unix": 1772442218.0,
+      "is_binary": false,
+      "summary": "---\nname: bad-agent\ndescription: This agent has broken YAML\nbroken_yaml: [unclosed list\n---\n\n# Bad Agent\n\nThis agent has invalid YAML frontmatter that should be detected.\n",
+      "relative_path": "test_fixtures/broken_agents/bad-agent.md"
+    },
+    {
+      "path": "/Users/caihongwei/.claude/skills/review-skill/test_fixtures/broken_agents/audit/invocation_checks.json",
+      "size": 7865,
+      "mtime": "2026-03-02T17:06:04",
+      "mtime_unix": 1772442364.0,
+      "is_binary": false,
+      "summary": "{\n  \"skill_name\": \"broken_agents\",\n  \"skill_path\": \"C:\\\\Users\\\\hcai\\\\.claude\\\\skills\\\\review-skill\\\\test_fixtures\\\\broken_agents\",\n  \"scan_time\": \"2026-03-02T17:06:02.586717\",\n  \"agent_dirs_scanned\": [\n    \"C:\\\\Users\\\\hcai\\\\.claude\\\\skills\\\\review-skill\\\\test_fixtures\\\\broken_agents\",\n    \"C:\\\\Users\\\\hcai\\\\.claude\\\\agents\"\n  ],\n  \"total_agent_files\": 27,\n  \"total_findings\": 27,\n  \"findings\": [\n    {\n      \"id\": \"AGENT-FM-1\",\n      \"type\": \"agent_frontmatter_invalid\",\n      \"severity\": \"high\",\n  ...",
+      "relative_path": "test_fixtures/broken_agents/audit/invocation_checks.json"
+    },
+    {
+      "path": "/Users/caihongwei/.claude/skills/review-skill/docs/EVOLUTION_PLAYBOOK.md",
+      "size": 4027,
+      "mtime": "2026-03-02T12:31:26",
+      "mtime_unix": 1772425886.0,
+      "is_binary": false,
+      "summary": "# Evolution Playbook - 进化实践手册\n\n## 概述\n\nEvolution Playbook 提供常见反模式、对标点和优先级策略，帮助 Evolution Strategist 生成高质量的改进建议。\n\n## 常见反模式 (Anti-Patterns)\n\n### Security 维度\n| 反模式 | 描述 | 风险 |\n|--------|------|------|\n| Over-privileged Tools | allowed-tools 包含 Bash/Write 等高风险工具 | 高 |\n| Secret Echo | 在输出中回显疑似 secrets | 高 |\n| Unsafe Command | 未过滤危险命令 (rm -rf, curl|sh) | 高 |\n| Missing disable-model-invocation | 审计类 skill 未禁用自动模型调用 | 中 |\n\n### UX 维度\n| 反模式 | 描述 | 风险 |\n|--------|------|------|\n| Vague Arguments | argument-...",
+      "relative_path": "docs/EVOLUTION_PLAYBOOK.md"
+    },
+    {
+      "path": "/Users/caihongwei/.claude/skills/review-skill/docs/RUBRIC.md",
+      "size": 3003,
+      "mtime": "2026-03-02T11:58:24",
+      "mtime_unix": 1772423904.0,
+      "is_binary": false,
+      "summary": "# review-skill Smoke Test Rubric\n\n## Overview\n\nThis document provides smoke test instructions for validating the review-skill installation.\n\n## Smoke Test Procedure\n\n### 1. Self-Audit Test\n\nRun the review-skill against itself to verify functionality:\n\n```bash\n# Navigate to review-skill scripts directory\ncd C:/Users/hcai/.claude/skills/review-skill/scripts\n\n# Run scan_skill.py\npython scan_skill.py review-skill\n\n# Run static_checks.py\npython static_checks.py C:/Users/hcai/.claude/skills/review-ski...",
+      "relative_path": "docs/RUBRIC.md"
+    },
+    {
+      "path": "/Users/caihongwei/.claude/skills/review-skill/scripts/make_context_bundle.py",
+      "size": 8605,
+      "mtime": "2026-03-02T12:32:24",
+      "mtime_unix": 1772425944.0,
+      "is_binary": false,
+      "summary": "#!/usr/bin/env python3\n\"\"\"\nmake_context_bundle.py - Context Bundle Generator for review-skill\n\nReads inventory.json and checks.json, generates context.md - a compressed\nLLM-friendly evidence summary with file references, WITHOUT echoing secrets.\n\nUsage:\n    python make_context_bundle.py <audit-dir>\n\nExamples:\n    python make_context_bundle.py ./audit_reports/review-skill/20260302_120018\n    python make_context_bundle.py --audit-dir ./audit_reports/team/20260302_120025\n\"\"\"\n\nimport os\nimport sys\ni...",
+      "relative_path": "scripts/make_context_bundle.py"
+    },
+    {
+      "path": "/Users/caihongwei/.claude/skills/review-skill/scripts/scan_skill.py",
+      "size": 11107,
+      "mtime": "2026-03-02T21:49:27.505101",
+      "mtime_unix": 1772459367.5051014,
+      "is_binary": false,
+      "summary": "#!/usr/bin/env python3\n\"\"\"\nscan_skill.py - Skill Scanner for review-skill\n\nScans a Claude Code skill directory and generates inventory.json with:\n- File listing with size, mtime\n- Key file summaries\n- Frontmatter parsing results\n\nUsage:\n    python scan_skill.py <skill-path|skill-name> [output-dir]\n\nExamples:\n    python scan_skill.py review-skill\n    python scan_skill.py /path/to/skill\n    python scan_skill.py team ./audit_reports\n\"\"\"\n\nimport os\nimport sys\nimport json\nimport re\nimport stat\nfrom d...",
+      "relative_path": "scripts/scan_skill.py"
+    },
+    {
+      "path": "/Users/caihongwei/.claude/skills/review-skill/scripts/verify_agent_frontmatter.py",
+      "size": 10948,
+      "mtime": "2026-03-02T17:32:54",
+      "mtime_unix": 1772443974.0,
+      "is_binary": false,
+      "summary": "#!/usr/bin/env python3\n\"\"\"\nverify_agent_frontmatter.py - Agent Markdown Frontmatter Verification Tool\n\nVerifies that agent Markdown files have valid YAML frontmatter:\n- Check for opening/closing '---' delimiters within first 80 lines\n- Verify required fields: name:, description:\n- Optional: Parse YAML to catch syntax errors\n\nUsage:\n    python verify_agent_frontmatter.py <agent_md_path>\n    python verify_agent_frontmatter.py --agent-dir <agents_dir>\n\nOutput:\n    Returns JSON with status: PASS|FAI...",
+      "relative_path": "scripts/verify_agent_frontmatter.py"
+    },
+    {
+      "path": "/Users/caihongwei/.claude/skills/review-skill/scripts/resolve_agents.py",
+      "size": 6494,
+      "mtime": "2026-03-02T17:01:40",
+      "mtime_unix": 1772442100.0,
+      "is_binary": false,
+      "summary": "#!/usr/bin/env python3\n\"\"\"\nresolve_agents.py - Resolve Agent Locations\n\nSearches for agent .md files in standard locations:\n- Project .claude/agents\n- User ~/.claude/agents (or %USERPROFILE%\\.claude\\agents on Windows)\n\nReturns name->path mapping and identifies conflicts.\n\nUsage:\n    python resolve_agents.py\n    python resolve_agents.py --project /path/to/project\n    python resolve_agents.py --output agents.json\n\nOutput:\n    JSON with agent name -> path mapping and conflicts\n\"\"\"\n\nimport os\nimport...",
+      "relative_path": "scripts/resolve_agents.py"
+    },
+    {
+      "path": "/Users/caihongwei/.claude/skills/review-skill/scripts/list_skills.py",
+      "size": 8786,
+      "mtime": "2026-03-02T13:00:14",
+      "mtime_unix": 1772427614.0,
+      "is_binary": false,
+      "summary": "#!/usr/bin/env python3\n\"\"\"\nlist_skills.py - Skill Discovery Tool for review-skill\n\nScans both project and personal skill directories to discover available skills.\nOutputs skills_index.json and console table.\n\nUsage:\n    python list_skills.py [--json-output <path>]\n\nExamples:\n    python list_skills.py\n    python list_skills.py --json-output ./skills_index.json\n\"\"\"\n\nimport os\nimport sys\nimport json\nfrom datetime import datetime\nfrom pathlib import Path\nimport argparse\n\n# Cross-platform home direct...",
+      "relative_path": "scripts/list_skills.py"
+    },
+    {
+      "path": "/Users/caihongwei/.claude/skills/review-skill/scripts/static_checks.py",
+      "size": 28584,
+      "mtime": "2026-03-02T21:21:21.507053",
+      "mtime_unix": 1772457681.5070534,
+      "is_binary": false,
+      "summary": "#!/usr/bin/env python3\n\"\"\"\nstatic_checks.py - Static Security Checks for review-skill\n\nPerforms static analysis on a Claude Code skill to detect:\n- Dangerous command patterns (rm -rf, del /s, curl | sh, etc.)\n- Suspected secrets (tokens, keys, passwords) - marks type + file + line only\n- Frontmatter risks (allowed-tools too broad, missing disable-model-invocation, etc.)\n\nOutput: checks.json with findings array\n\nUsage:\n    python static_checks.py <skill-path> [output-dir]\n    python static_checks...",
+      "relative_path": "scripts/static_checks.py"
+    },
+    {
+      "path": "/Users/caihongwei/.claude/skills/review-skill/scripts/debug_env.py",
+      "size": 4129,
+      "mtime": "2026-03-02T12:32:48",
+      "mtime_unix": 1772425968.0,
+      "is_binary": false,
+      "summary": "#!/usr/bin/env python3\n\"\"\"\ndebug_env.py - Environment Debugger for review-skill\n\nCaptures environment details for diagnosing team vs non-team execution differences:\n- Current working directory (cwd)\n- Python executable path\n- Command line arguments (argv)\n- PATH environment variable (truncated)\n- Environment variables snapshot\n\nUsage:\n    python debug_env.py [output-file]\n\nExamples:\n    python debug_env.py\n    python debug_env.py ./preflight_env.json\n\"\"\"\n\nimport os\nimport sys\nimport json\nimport ...",
+      "relative_path": "scripts/debug_env.py"
+    },
+    {
+      "path": "/Users/caihongwei/.claude/skills/review-skill/scripts/verify_report_schema.py",
+      "size": 13261,
+      "mtime": "2026-03-02T17:07:50",
+      "mtime_unix": 1772442470.0,
+      "is_binary": false,
+      "summary": "#!/usr/bin/env python3\n\"\"\"\nverify_report_schema.py - Report Schema Verification Tool\n\nVerifies that a skill audit report contains the required sections:\n- 改进建议 (Opportunities) - at least 5 items\n- 演进路线 (Evolution Roadmap)\n- Backlog - at least 5 items with acceptance + rollback\n\nUsage:\n    python verify_report_schema.py <report.md>\n    python verify_report_schema.py <report.md> --verbose\n\nExit codes:\n    0 - PASS: All required sections present with minimum items\n    1 - FAIL: Missing sections or ...",
+      "relative_path": "scripts/verify_report_schema.py"
+    },
+    {
+      "path": "/Users/caihongwei/.claude/skills/review-skill/scripts/extract_agent_refs.py",
+      "size": 5640,
+      "mtime": "2026-03-02T17:00:42",
+      "mtime_unix": 1772442042.0,
+      "is_binary": false,
+      "summary": "#!/usr/bin/env python3\n\"\"\"\nextract_agent_refs.py - Extract Agent References from Skill\n\nExtracts agent names referenced in skill code for targeted verification.\nFalls back to full agent health check if extraction fails.\n\nUsage:\n    python extract_agent_refs.py <skill-path>\n    python extract_agent_refs.py <skill-path> --output refs.json\n\nOutput:\n    JSON with referenced agent names\n\"\"\"\n\nimport os\nimport sys\nimport re\nimport json\nfrom pathlib import Path\nfrom datetime import datetime\n\n\n# Patterns...",
+      "relative_path": "scripts/extract_agent_refs.py"
+    },
+    {
+      "path": "/Users/caihongwei/.claude/skills/review-skill/scripts/batch_quick_audit.py",
+      "size": 9393,
+      "mtime": "2026-03-02T13:02:26",
+      "mtime_unix": 1772427746.0,
+      "is_binary": false,
+      "summary": "#!/usr/bin/env python3\n\"\"\"\nbatch_quick_audit.py - Batch Quick Audit Tool for review-skill\n\nRuns quick audits on multiple skills without LLM agents.\nGenerates inventory.json, checks.json, and summary.md for each skill.\nOutputs all_skills_summary.md with ranking.\n\nUsage:\n    python batch_quick_audit.py [--output-dir <path>] [--source project|personal]\n\nExamples:\n    python batch_quick_audit.py\n    python batch_quick_audit.py --source personal\n    python batch_quick_audit.py --output-dir ./audits\n\"...",
+      "relative_path": "scripts/batch_quick_audit.py"
+    },
+    {
+      "path": "/Users/caihongwei/.claude/skills/review-skill/scripts/verify_invocation_chain.py",
+      "size": 18672,
+      "mtime": "2026-03-02T17:43:12",
+      "mtime_unix": 1772444592.0,
+      "is_binary": false,
+      "summary": "#!/usr/bin/env python3\n\"\"\"\nverify_invocation_chain.py - Invocation Chain and Agent Frontmatter Verification\n\nScans skill for agent references and verifies YAML frontmatter:\n1. Find all agent .md files in agents/ directories\n2. Verify each agent's frontmatter using verify_agent_frontmatter.py\n3. Write results to invocation_checks.json\n\nSupports --agent-scope parameter:\n- referenced: Only verify agents referenced in skill code (default)\n- project: Verify project-level agents only\n- user: Verify us...",
+      "relative_path": "scripts/verify_invocation_chain.py"
+    },
+    {
+      "path": "/Users/caihongwei/.claude/skills/review-skill/scripts/cleanup_audits.py",
+      "size": 4344,
+      "mtime": "2026-03-02T14:24:22",
+      "mtime_unix": 1772432662.0,
+      "is_binary": false,
+      "summary": "#!/usr/bin/env python3\n\"\"\"\ncleanup_audits.py - Clean up old audit reports\n\nUsage:\n    python cleanup_audits.py --retain-days 7          # Dry-run (default)\n    python cleanup_audits.py --retain-days 7 --yes  # Actually delete\n    python cleanup_audits.py --retain-days 30 --yes # Keep last 30 days\n\nParameters:\n    --retain-days N  : Keep audits from the last N days (default: 7)\n    --dry-run        : Show what would be deleted without deleting (default)\n    --yes, -y        : Actually perform the...",
+      "relative_path": "scripts/cleanup_audits.py"
+    },
+    {
+      "path": "/Users/caihongwei/.claude/skills/review-skill/templates/EVOLUTION_BACKLOG.md",
+      "size": 2367,
+      "mtime": "2026-03-02T12:30:46",
+      "mtime_unix": 1772425846.0,
+      "is_binary": false,
+      "summary": "# Evolution Backlog Template - 进化待办清单模板\n\n## 概述\n\nEvolution Backlog 是 review-skill v0.2 输出的可执行改进项清单，每项包含验收标准和回滚方案。\n\n## 标准字段\n\n每个 backlog 项必须包含以下字段：\n\n| 字段 | 必填 | 说明 |\n|------|------|------|\n| `id` | 是 | 唯一标识，格式: `EV-{序号}` |\n| `theme` | 是 | 主题分类 (security/ux/flow/maintainability/cost) |\n| `title` | 是 | 简短标题 |\n| `description` | 是 | 详细描述 |\n| `scope` | 是 | 影响的文件/模块 |\n| `priority` | 是 | P0/P1/P2/P3 |\n| `risk` | 是 | low/medium/high |\n| `effort` | 是 | S/M/L/XL (工时估算) |\n| `status` | 是 | pending/in-progress/...",
+      "relative_path": "templates/EVOLUTION_BACKLOG.md"
+    },
+    {
+      "path": "/Users/caihongwei/.claude/skills/review-skill/templates/ROUND_TABLE.md",
+      "size": 2621,
+      "mtime": "2026-03-02T12:30:16",
+      "mtime_unix": 1772425816.0,
+      "is_binary": false,
+      "summary": "# Roundtable Template - 圆桌会议模板\n\n## 概述\n\nRoundtable 是 review-skill v0.2 引入的多角色并行评审机制，模拟专家圆桌讨论，从不同维度对 skill 进行全面评估。\n\n## 角色定义\n\n### 1. Security Reviewer\n- **职责**: 评估技能的安全性\n- **关注点**:\n  - 危险命令检测 (dangerous commands)\n  - 疑似 secrets 泄露\n  - frontmatter 配置风险\n  - allowed-tools 是否过度宽松\n\n### 2. UX Reviewer\n- **职责**: 评估用户体验和可用性\n- **关注点**:\n  - argument-hint 是否清晰\n  - 文档完整性\n  - 示例是否充分\n  - 错误处理是否友好\n\n### 3. Flow Reviewer\n- **职责**: 评估工作流设计\n- **关注点**:\n  - 步骤是否逻辑清晰\n  - 是否有清晰的入口/出口\n  - 是否有适当的验证点\n  - 是否支持恢复/重试\n\n### 4. M...",
+      "relative_path": "templates/ROUND_TABLE.md"
+    },
+    {
+      "path": "/Users/caihongwei/.claude/skills/review-skill/templates/REPORT_TEMPLATE.md",
+      "size": 7540,
+      "mtime": "2026-03-02T21:22:19.753058",
+      "mtime_unix": 1772457739.7530582,
+      "is_binary": false,
+      "summary": "# Skill Audit Report Template\n\n## Summary\n\n| Field | Value |\n|-------|-------|\n| **Skill Name** | {skill_name} |\n| **Audit Date** | {audit_date} |\n| **Overall Score** | {overall_score}/10 |\n| **Auditor** | review-skill v0.32 |\n\n## Scorecard\n\n| Dimension | Score (1-10) | Notes |\n|-----------|-------------|-------|\n| Documentation | {doc_score} | {doc_notes} |\n| Security | {security_score} | {security_notes} |\n| Code Quality | {quality_score} | {quality_notes} |\n| Compliance | {compliance_score} |...",
+      "relative_path": "templates/REPORT_TEMPLATE.md"
+    }
+  ],
+  "frontmatter": {
+    "name": "review-skill",
+    "description": "Read-only audit tool for Claude Code skills - generates structured audit reports with findings, fix suggestions, and evidence packages (v0.31: with Recommendations Gate)",
+    "argument-hint": "<skill-name|skill-path> [--deep]",
+    "disable-model-invocation": "true",
+    "allowed-tools": "Read, Grep, Glob, Bash",
+    "raw_frontmatter": "name: review-skill\ndescription: Read-only audit tool for Claude Code skills - generates structured audit reports with findings, fix suggestions, and evidence packages (v0.31: with Recommendations Gate)\nargument-hint: \"<skill-name|skill-path> [--deep]\"\ndisable-model-invocation: true\nallowed-tools: Read, Grep, Glob, Bash\n# Bash Usage: Only used to run Python scripts in scripts/ directory. Commands are whitelisted:\n#   python scripts/scan_skill.py, python scripts/static_checks.py, python scripts/cleanup_audits.py\n# No user input is executed. This is a read-only audit tool."
+  },
+  "summary": {
+    "total_files": 20,
+    "total_size": 165706,
+    "file_types": {
+      ".md": 7,
+      ".json": 1,
+      ".py": 12
+    }
+  }
+}

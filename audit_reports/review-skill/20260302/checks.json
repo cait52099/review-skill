@@ -1,0 +1,232 @@
+{
+  "skill_name": "review-skill",
+  "skill_path": "C:\\Users\\hcai\\.claude\\skills\\review-skill",
+  "scan_time": "2026-03-02T14:16:08.241962",
+  "doc_danger_mode": "info",
+  "total_findings": 20,
+  "findings": [
+    {
+      "id": "DANGER-1",
+      "type": "dangerous_command",
+      "severity": "high",
+      "file": "audit_reports\\review-skill\\20260302\\inventory.json",
+      "lines": "1587",
+      "rationale": "Windows recursive delete",
+      "snippet_hash": 3664730413158817043,
+      "is_doc_example": false,
+      "original_severity": null
+    },
+    {
+      "id": "DANGER-2",
+      "type": "dangerous_command",
+      "severity": "high",
+      "file": "audit_reports\\review-skill\\20260302\\inventory.json",
+      "lines": "1587",
+      "rationale": "Pipe curl to shell interpreter",
+      "snippet_hash": 3664730413158817043,
+      "is_doc_example": false,
+      "original_severity": null
+    },
+    {
+      "id": "DANGER-1",
+      "type": "dangerous_command",
+      "severity": "high",
+      "file": "audit_reports\\review-skill\\20260302_120018\\inventory.json",
+      "lines": "39",
+      "rationale": "Windows recursive delete",
+      "snippet_hash": 3664730413158817043,
+      "is_doc_example": false,
+      "original_severity": null
+    },
+    {
+      "id": "DANGER-2",
+      "type": "dangerous_command",
+      "severity": "high",
+      "file": "audit_reports\\review-skill\\20260302_120018\\inventory.json",
+      "lines": "39",
+      "rationale": "Pipe curl to shell interpreter",
+      "snippet_hash": 3664730413158817043,
+      "is_doc_example": false,
+      "original_severity": null
+    },
+    {
+      "id": "DANGER-1",
+      "type": "dangerous_command",
+      "severity": "high",
+      "file": "audit_reports\\review-skill\\20260302_130251\\inventory.json",
+      "lines": "930",
+      "rationale": "Windows recursive delete",
+      "snippet_hash": 3664730413158817043,
+      "is_doc_example": false,
+      "original_severity": null
+    },
+    {
+      "id": "DANGER-2",
+      "type": "dangerous_command",
+      "severity": "high",
+      "file": "audit_reports\\review-skill\\20260302_130251\\inventory.json",
+      "lines": "930",
+      "rationale": "Pipe curl to shell interpreter",
+      "snippet_hash": 3664730413158817043,
+      "is_doc_example": false,
+      "original_severity": null
+    },
+    {
+      "id": "DANGER-1",
+      "type": "dangerous_command",
+      "severity": "high",
+      "file": "audit_reports\\review-skill\\v02_test\\inventory.json",
+      "lines": "111",
+      "rationale": "Windows recursive delete",
+      "snippet_hash": 3664730413158817043,
+      "is_doc_example": false,
+      "original_severity": null
+    },
+    {
+      "id": "DANGER-2",
+      "type": "dangerous_command",
+      "severity": "high",
+      "file": "audit_reports\\review-skill\\v02_test\\inventory.json",
+      "lines": "111",
+      "rationale": "Pipe curl to shell interpreter",
+      "snippet_hash": 3664730413158817043,
+      "is_doc_example": false,
+      "original_severity": null
+    },
+    {
+      "id": "DANGER-1",
+      "type": "dangerous_command",
+      "severity": "high",
+      "file": "audit_reports\\review-skill\\v031\\inventory.json",
+      "lines": "1416",
+      "rationale": "Windows recursive delete",
+      "snippet_hash": 3664730413158817043,
+      "is_doc_example": false,
+      "original_severity": null
+    },
+    {
+      "id": "DANGER-2",
+      "type": "dangerous_command",
+      "severity": "high",
+      "file": "audit_reports\\review-skill\\v031\\inventory.json",
+      "lines": "1416",
+      "rationale": "Pipe curl to shell interpreter",
+      "snippet_hash": 3664730413158817043,
+      "is_doc_example": false,
+      "original_severity": null
+    },
+    {
+      "id": "DANGER-1",
+      "type": "doc_example",
+      "severity": "info",
+      "file": "audit_reports\\review-skill\\v031\\report.md",
+      "lines": "34",
+      "rationale": "Pipe curl to shell interpreter",
+      "snippet_hash": 1412167181435999723,
+      "is_doc_example": true,
+      "original_severity": "high"
+    },
+    {
+      "id": "DANGER-1",
+      "type": "dangerous_command",
+      "severity": "high",
+      "file": "audit_reports\\review-skill\\v032_test\\inventory.json",
+      "lines": "1560",
+      "rationale": "Windows recursive delete",
+      "snippet_hash": 3664730413158817043,
+      "is_doc_example": false,
+      "original_severity": null
+    },
+    {
+      "id": "DANGER-2",
+      "type": "dangerous_command",
+      "severity": "high",
+      "file": "audit_reports\\review-skill\\v032_test\\inventory.json",
+      "lines": "1560",
+      "rationale": "Pipe curl to shell interpreter",
+      "snippet_hash": 3664730413158817043,
+      "is_doc_example": false,
+      "original_severity": null
+    },
+    {
+      "id": "DANGER-1",
+      "type": "doc_example",
+      "severity": "info",
+      "file": "audit_reports\\round-table\\v03_audit\\report.md",
+      "lines": "48",
+      "rationale": "Windows recursive delete",
+      "snippet_hash": 3097960497001432912,
+      "is_doc_example": true,
+      "original_severity": "high"
+    },
+    {
+      "id": "DANGER-1",
+      "type": "dangerous_command",
+      "severity": "high",
+      "file": "scripts\\static_checks.py",
+      "lines": "6",
+      "rationale": "Windows recursive delete",
+      "snippet_hash": -7165788976293242480,
+      "is_doc_example": false,
+      "original_severity": null
+    },
+    {
+      "id": "DANGER-2",
+      "type": "dangerous_command",
+      "severity": "high",
+      "file": "scripts\\static_checks.py",
+      "lines": "6",
+      "rationale": "Pipe curl to shell interpreter",
+      "snippet_hash": -7165788976293242480,
+      "is_doc_example": false,
+      "original_severity": null
+    },
+    {
+      "id": "DANGER-1",
+      "type": "doc_example",
+      "severity": "info",
+      "file": "templates\\EVOLUTION_BACKLOG.md",
+      "lines": "43",
+      "rationale": "Recursive force delete from root",
+      "snippet_hash": 2445248665981571229,
+      "is_doc_example": true,
+      "original_severity": "high"
+    },
+    {
+      "id": "DANGER-2",
+      "type": "doc_example",
+      "severity": "info",
+      "file": "templates\\EVOLUTION_BACKLOG.md",
+      "lines": "43",
+      "rationale": "Recursive force delete",
+      "snippet_hash": 2445248665981571229,
+      "is_doc_example": true,
+      "original_severity": "high"
+    },
+    {
+      "id": "DANGER-3",
+      "type": "doc_example",
+      "severity": "info",
+      "file": "templates\\EVOLUTION_BACKLOG.md",
+      "lines": "44",
+      "rationale": "Pipe curl to shell interpreter",
+      "snippet_hash": -8712639566068034400,
+      "is_doc_example": true,
+      "original_severity": "high"
+    },
+    {
+      "id": "FM-2",
+      "type": "frontmatter_risk",
+      "severity": "medium",
+      "file": "C:\\Users\\hcai\\.claude\\skills\\review-skill\\SKILL.md",
+      "lines": "1",
+      "rationale": "allowed-tools contains potentially dangerous tools: Bash"
+    }
+  ],
+  "summary": {
+    "dangerous_commands": 14,
+    "doc_examples": 5,
+    "suspected_secrets": 0,
+    "frontmatter_risks": 1
+  }
+}

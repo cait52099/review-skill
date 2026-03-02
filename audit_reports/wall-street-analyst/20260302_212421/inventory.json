@@ -1,0 +1,40 @@
+{
+  "skill_name": "wall-street-analyst",
+  "skill_path": "/Users/caihongwei/.claude/skills/wall-street-analyst",
+  "scan_time": "2026-03-02T21:24:21.672123",
+  "files": [
+    {
+      "path": "/Users/caihongwei/.claude/skills/wall-street-analyst/SKILL.md",
+      "size": 4451,
+      "mtime": "2026-03-02T07:20:00.448719",
+      "mtime_unix": 1772407200.4487185,
+      "is_binary": false,
+      "summary": "---\nname: wall-street-analyst\ndescription: >\n  Perform professional-grade financial analysis using Wall Street frameworks.\n  Use this skill whenever the user asks about stock valuation, company analysis,\n  M&A analysis, IPO pricing, credit analysis, LBO modeling, financial modeling,\n  DCF valuation, comparable company analysis, investment memos, unit economics,\n  sensitivity analysis, or any request to evaluate whether a stock or company is\n  worth investing in. Also trigger when users ask \"is X...",
+      "relative_path": "SKILL.md"
+    },
+    {
+      "path": "/Users/caihongwei/.claude/skills/wall-street-analyst/references/prompts.md",
+      "size": 16764,
+      "mtime": "2026-03-02T07:20:00.450940",
+      "mtime_unix": 1772407200.4509404,
+      "is_binary": false,
+      "summary": "# Wall Street Analyst — Prompt Templates\n\nThis file contains 12 institutional-grade financial analysis frameworks.\nEach section is a complete template. Replace bracketed placeholders with\nreal data gathered via web search and user input.\n\n## Table of Contents\n\n1. [DCF Valuation Model](#1-dcf-valuation-model)\n2. [Three-Statement Financial Model](#2-three-statement-financial-model)\n3. [M&A Accretion/Dilution Analysis](#3-ma-accretiondilution-analysis)\n4. [LBO (Leveraged Buyout) Model](#4-lbo-lever...",
+      "relative_path": "references/prompts.md"
+    }
+  ],
+  "frontmatter": {
+    "name": "wall-street-analyst",
+    "description": ">",
+    "argument-hint": null,
+    "disable-model-invocation": null,
+    "allowed-tools": null,
+    "raw_frontmatter": "name: wall-street-analyst\ndescription: >\n  Perform professional-grade financial analysis using Wall Street frameworks.\n  Use this skill whenever the user asks about stock valuation, company analysis,\n  M&A analysis, IPO pricing, credit analysis, LBO modeling, financial modeling,\n  DCF valuation, comparable company analysis, investment memos, unit economics,\n  sensitivity analysis, or any request to evaluate whether a stock or company is\n  worth investing in. Also trigger when users ask \"is X a good stock\", \"should I\n  invest in X\", \"what is X worth\", \"analyze X company\", or want to build any\n  kind of financial model. This skill provides 12 institutional-grade analysis\n  frameworks used by Goldman Sachs, Morgan Stanley, JP Morgan, KKR, Blackstone,\n  and other top firms."
+  },
+  "summary": {
+    "total_files": 2,
+    "total_size": 21215,
+    "file_types": {
+      ".md": 2
+    }
+  }
+}

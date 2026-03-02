@@ -1,0 +1,32 @@
+{
+  "skill_name": "wall-street-analyst",
+  "skill_path": "/Users/caihongwei/.claude/skills/wall-street-analyst",
+  "scan_time": "2026-03-02T21:24:25.559527",
+  "doc_danger_mode": "info",
+  "total_findings": 2,
+  "findings": [
+    {
+      "id": "FM-1",
+      "type": "frontmatter_risk",
+      "severity": "medium",
+      "file": "/Users/caihongwei/.claude/skills/wall-street-analyst/SKILL.md",
+      "lines": "1",
+      "rationale": "disable-model-invocation is not set to true - skill may invoke AI models unexpectedly"
+    },
+    {
+      "id": "FM-INFO-1",
+      "type": "frontmatter_info",
+      "severity": "info",
+      "file": "/Users/caihongwei/.claude/skills/wall-street-analyst/SKILL.md",
+      "lines": "1",
+      "rationale": "allowed-tools not explicitly specified - this is acceptable (defaults to all tools)",
+      "note": "allowed-tools is not a hard security boundary - it serves as a hint to the agent. Consider documenting tool requirements in SKILL.md instead of enforcing via allowed-tools."
+    }
+  ],
+  "summary": {
+    "dangerous_commands": 0,
+    "doc_examples": 0,
+    "suspected_secrets": 0,
+    "frontmatter_risks": 1
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "skill_name": "round-table",
+  "skill_path": "/Users/caihongwei/.claude/skills/round-table",
+  "scan_time": "2026-03-02T19:38:12.991143",
+  "doc_danger_mode": "info",
+  "total_findings": 0,
+  "findings": [],
+  "summary": {
+    "dangerous_commands": 0,
+    "doc_examples": 0,
+    "suspected_secrets": 0,
+    "frontmatter_risks": 0
+  }
+}

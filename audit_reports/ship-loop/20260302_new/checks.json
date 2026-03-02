@@ -1,0 +1,63 @@
+{
+  "skill_name": "ship-loop",
+  "skill_path": "/Users/caihongwei/.claude/skills/ship-loop",
+  "scan_time": "2026-03-02T21:23:05.923472",
+  "doc_danger_mode": "info",
+  "total_findings": 5,
+  "findings": [
+    {
+      "id": "FM-1-WF",
+      "type": "frontmatter_policy",
+      "severity": "warn",
+      "file": "/Users/caihongwei/.claude/skills/ship-loop/SKILL.md",
+      "lines": "1",
+      "rationale": "disable-model-invocation not set - workflow/execute skills may need external model calls. If calling Codex/other agents, document the model call boundaries in SKILL.md",
+      "policy": "WORKFLOW_BOUNDARY_REQUIRED",
+      "suggestion": "Add \"Model Call Boundaries\" section in SKILL.md describing when and what external models are called"
+    },
+    {
+      "id": "POLICY-1",
+      "type": "policy_gates",
+      "severity": "medium",
+      "file": "/Users/caihongwei/.claude/skills/ship-loop/SKILL.md",
+      "lines": "1",
+      "rationale": "Write/Edit tools present but no \"写入范围 (write scope)\" declaration found. Document what files/directories can be written.",
+      "policy": "WRITE_SCOPE_REQUIRED",
+      "suggestion": "Add section: ## Write Scope\n- Output directory: .gate/\n- Target files: *.md, *.json"
+    },
+    {
+      "id": "POLICY-2",
+      "type": "policy_gates",
+      "severity": "medium",
+      "file": "/Users/caihongwei/.claude/skills/ship-loop/SKILL.md",
+      "lines": "1",
+      "rationale": "Write/Edit tools present but no \"apply gate\" (read-only default + user confirm) described.",
+      "policy": "APPLY_GATE_REQUIRED",
+      "suggestion": "Add section: ## Apply Gate\n- Default: read-only dry-run\n- Apply: requires user confirmation"
+    },
+    {
+      "id": "POLICY-3",
+      "type": "policy_gates",
+      "severity": "medium",
+      "file": "/Users/caihongwei/.claude/skills/ship-loop/SKILL.md",
+      "lines": "1",
+      "rationale": "Write/Edit tools present but no rollback/backup strategy documented.",
+      "policy": "ROLLBACK_REQUIRED",
+      "suggestion": "Add section: ## Rollback Strategy\n- Backup before write: yes/no\n- Undo mechanism: git revert / manual"
+    },
+    {
+      "id": "FM-3",
+      "type": "frontmatter_risk",
+      "severity": "low",
+      "file": "/Users/caihongwei/.claude/skills/ship-loop/SKILL.md",
+      "lines": "1",
+      "rationale": "allowed-tools has 13 tools - consider restricting to minimal required set"
+    }
+  ],
+  "summary": {
+    "dangerous_commands": 0,
+    "doc_examples": 0,
+    "suspected_secrets": 0,
+    "frontmatter_risks": 1
+  }
+}

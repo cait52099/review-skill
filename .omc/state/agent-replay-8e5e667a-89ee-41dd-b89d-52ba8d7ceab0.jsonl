@@ -1,0 +1,10 @@
+{"t":0,"agent":"ad84a17","agent_type":"unknown","event":"agent_stop","success":true}
+{"t":0,"agent":"a6973dc","agent_type":"unknown","event":"agent_stop","success":true}
+{"t":0,"agent":"system","event":"skill_invoked","skill_name":"oh-my-claudecode:team"}
+{"t":0,"agent":"aab3db9","agent_type":"executor","event":"agent_start","parent_mode":"none"}
+{"t":0,"agent":"aab3db9","agent_type":"executor","event":"agent_stop","success":true,"duration_ms":242069}
+{"t":0,"agent":"a826fdf","agent_type":"unknown","event":"agent_stop","success":true}
+{"t":0,"agent":"a7e725a","agent_type":"unknown","event":"agent_stop","success":true}
+{"t":0,"agent":"ab7d70b","agent_type":"unknown","event":"agent_stop","success":true}
+{"t":0,"agent":"ae0b740","agent_type":"unknown","event":"agent_stop","success":true}
+{"t":0,"agent":"abe7ed7","agent_type":"unknown","event":"agent_stop","success":true}

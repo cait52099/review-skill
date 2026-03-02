@@ -1,0 +1,70 @@
+{
+  "skill_name": "ship-loop",
+  "skill_path": "/Users/caihongwei/.claude/skills/ship-loop",
+  "scan_time": "2026-03-02T21:05:38.709084",
+  "files": [
+    {
+      "path": "/Users/caihongwei/.claude/skills/ship-loop/SKILL.md",
+      "size": 2260,
+      "mtime": "2026-03-01T20:49:35.789364",
+      "mtime_unix": 1772369375.7893643,
+      "is_binary": false,
+      "summary": "---\nname: ship-loop\ndescription: Team-5 implement + UltraQA-style fix loop + Codex read-only recheck (JSONL events visible) until PASS.\nargument-hint: \"[base_branch=main] [max_rounds=3]\"\ndisable-model-invocation: false\nallowed-tools: Read,Write,Edit,MultiEdit,Glob,Grep,LS,Bash(git *),Bash(codex *),Bash(python3 *)\n---\n\n# ship-loop\n\n## Goal\n把用户提供的“结构化需求（SoT）”落地为可验收结果，并通过 Codex 只读复核门禁。最多循环 `$2` 轮（默认3）。\n\n## Output layout\n.gate/${CLAUDE_SESSION_ID}/\n- 00_requirements.md\n- iter_01/ ... iter_N/\n  - cla...",
+      "relative_path": "SKILL.md"
+    },
+    {
+      "path": "/Users/caihongwei/.claude/skills/ship-loop/schemas/review.schema.json",
+      "size": 1215,
+      "mtime": "2026-03-01T20:35:57.041136",
+      "mtime_unix": 1772368557.0411358,
+      "is_binary": false,
+      "summary": "{\n  \"type\": \"object\",\n  \"additionalProperties\": false,\n  \"required\": [\"verdict\", \"summary\", \"blocking_issues\", \"non_blocking_issues\", \"suggested_tests\", \"risk_notes\"],\n  \"properties\": {\n    \"verdict\": { \"type\": \"string\", \"enum\": [\"PASS\", \"NEEDS_FIXES\"] },\n    \"summary\": { \"type\": \"string\" },\n    \"blocking_issues\": {\n      \"type\": \"array\",\n      \"items\": {\n        \"type\": \"object\",\n        \"additionalProperties\": false,\n        \"required\": [\"title\", \"details\", \"files\"],\n        \"properties\": {\n  ...",
+      "relative_path": "schemas/review.schema.json"
+    },
+    {
+      "path": "/Users/caihongwei/.claude/skills/ship-loop/scripts/render_review.py",
+      "size": 1530,
+      "mtime": "2026-03-01T20:36:23.939540",
+      "mtime_unix": 1772368583.9395404,
+      "is_binary": false,
+      "summary": "#!/usr/bin/env python3\nimport json, sys, pathlib\n\np = pathlib.Path(sys.argv[1])\ndata = json.loads(p.read_text(encoding=\"utf-8\"))\n\ndef section(title): return f\"\\n## {title}\\n\"\n\nmd = []\nmd.append(\"# Codex Recheck Report\\n\")\nmd.append(f\"- Verdict: **{data['verdict']}**\\n\")\nmd.append(section(\"Summary\"))\nmd.append(data[\"summary\"].strip() + \"\\n\")\n\nmd.append(section(\"Blocking issues\"))\nif data[\"blocking_issues\"]:\n    for i, it in enumerate(data[\"blocking_issues\"], 1):\n        md.append(f\"### B{i}. {it[...",
+      "relative_path": "scripts/render_review.py"
+    },
+    {
+      "path": "/Users/caihongwei/.claude/skills/ship-loop/scripts/run_codex_recheck.sh",
+      "size": 1711,
+      "mtime": "2026-03-01T20:36:33.915044",
+      "mtime_unix": 1772368593.9150436,
+      "is_binary": false,
+      "summary": "#!/usr/bin/env bash\nset -euo pipefail\n\nSESSION_ID=\"${1:?session_id}\"\nBASE_BRANCH=\"${2:-main}\"\nITER=\"${3:?iter}\"\n\nROOT_DIR=\".gate/${SESSION_ID}/iter_${ITER}\"\nmkdir -p \"${ROOT_DIR}\"\n\nSCHEMA=\"$HOME/.claude/skills/ship-loop/schemas/review.schema.json\"\nOUT_JSON=\"${ROOT_DIR}/codex_review.json\"\nEVENTS_JSONL=\"${ROOT_DIR}/events.jsonl\"\nOUT_MD=\"${ROOT_DIR}/codex_review.md\"\n\nREQ_FILE=\".gate/${SESSION_ID}/00_requirements.md\"\nULTRAQA_FILE=\"${ROOT_DIR}/ultraqa_report.md\"\n\nPROMPT=\"$(cat <<'P'\nYou are a strict ...",
+      "relative_path": "scripts/run_codex_recheck.sh"
+    },
+    {
+      "path": "/Users/caihongwei/.claude/skills/ship-loop/scripts/pretty_codex_events.py",
+      "size": 999,
+      "mtime": "2026-03-01T20:36:07.781785",
+      "mtime_unix": 1772368567.7817852,
+      "is_binary": false,
+      "summary": "#!/usr/bin/env python3\nimport json, sys\n\ndef emit(s: str):\n    sys.stdout.write(s + \"\\n\")\n    sys.stdout.flush()\n\nfor line in sys.stdin:\n    line = line.strip()\n    if not line:\n        continue\n    try:\n        e = json.loads(line)\n    except Exception:\n        emit(line)\n        continue\n\n    t = e.get(\"type\", \"\")\n    if t in (\"thread.started\", \"turn.started\"):\n        emit(f\"[{t}]\")\n    elif t == \"turn.completed\":\n        usage = e.get(\"usage\") or {}\n        emit(f\"[turn.completed] usage={usa...",
+      "relative_path": "scripts/pretty_codex_events.py"
+    }
+  ],
+  "frontmatter": {
+    "name": "ship-loop",
+    "description": "Team-5 implement + UltraQA-style fix loop + Codex read-only recheck (JSONL events visible) until PASS.",
+    "argument-hint": "[base_branch=main] [max_rounds=3]",
+    "disable-model-invocation": "false",
+    "allowed-tools": "Read,Write,Edit,MultiEdit,Glob,Grep,LS,Bash(git *),Bash(codex *),Bash(python3 *)",
+    "raw_frontmatter": "name: ship-loop\ndescription: Team-5 implement + UltraQA-style fix loop + Codex read-only recheck (JSONL events visible) until PASS.\nargument-hint: \"[base_branch=main] [max_rounds=3]\"\ndisable-model-invocation: false\nallowed-tools: Read,Write,Edit,MultiEdit,Glob,Grep,LS,Bash(git *),Bash(codex *),Bash(python3 *)"
+  },
+  "summary": {
+    "total_files": 5,
+    "total_size": 7715,
+    "file_types": {
+      ".md": 1,
+      ".json": 1,
+      ".py": 2,
+      ".sh": 1
+    }
+  }
+}

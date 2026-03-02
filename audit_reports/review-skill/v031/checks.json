@@ -1,0 +1,147 @@
+{
+  "skill_name": "review-skill",
+  "skill_path": "C:\\Users\\hcai\\.claude\\skills\\review-skill",
+  "scan_time": "2026-03-02T13:48:19.605681",
+  "total_findings": 15,
+  "findings": [
+    {
+      "id": "DANGER-1",
+      "type": "dangerous_command",
+      "severity": "high",
+      "file": "audit_reports\\review-skill\\20260302_120018\\inventory.json",
+      "lines": "39",
+      "rationale": "Windows recursive delete",
+      "snippet_hash": 5598120166401347613
+    },
+    {
+      "id": "DANGER-2",
+      "type": "dangerous_command",
+      "severity": "high",
+      "file": "audit_reports\\review-skill\\20260302_120018\\inventory.json",
+      "lines": "39",
+      "rationale": "Pipe curl to shell interpreter",
+      "snippet_hash": 5598120166401347613
+    },
+    {
+      "id": "DANGER-1",
+      "type": "dangerous_command",
+      "severity": "high",
+      "file": "audit_reports\\review-skill\\20260302_130251\\inventory.json",
+      "lines": "930",
+      "rationale": "Windows recursive delete",
+      "snippet_hash": 5598120166401347613
+    },
+    {
+      "id": "DANGER-2",
+      "type": "dangerous_command",
+      "severity": "high",
+      "file": "audit_reports\\review-skill\\20260302_130251\\inventory.json",
+      "lines": "930",
+      "rationale": "Pipe curl to shell interpreter",
+      "snippet_hash": 5598120166401347613
+    },
+    {
+      "id": "DANGER-1",
+      "type": "dangerous_command",
+      "severity": "high",
+      "file": "audit_reports\\review-skill\\v02_test\\inventory.json",
+      "lines": "111",
+      "rationale": "Windows recursive delete",
+      "snippet_hash": 5598120166401347613
+    },
+    {
+      "id": "DANGER-2",
+      "type": "dangerous_command",
+      "severity": "high",
+      "file": "audit_reports\\review-skill\\v02_test\\inventory.json",
+      "lines": "111",
+      "rationale": "Pipe curl to shell interpreter",
+      "snippet_hash": 5598120166401347613
+    },
+    {
+      "id": "DANGER-1",
+      "type": "dangerous_command",
+      "severity": "high",
+      "file": "audit_reports\\review-skill\\v031\\inventory.json",
+      "lines": "1416",
+      "rationale": "Windows recursive delete",
+      "snippet_hash": 5598120166401347613
+    },
+    {
+      "id": "DANGER-2",
+      "type": "dangerous_command",
+      "severity": "high",
+      "file": "audit_reports\\review-skill\\v031\\inventory.json",
+      "lines": "1416",
+      "rationale": "Pipe curl to shell interpreter",
+      "snippet_hash": 5598120166401347613
+    },
+    {
+      "id": "DANGER-1",
+      "type": "dangerous_command",
+      "severity": "high",
+      "file": "audit_reports\\round-table\\v03_audit\\report.md",
+      "lines": "48",
+      "rationale": "Windows recursive delete",
+      "snippet_hash": 7124949193219888398
+    },
+    {
+      "id": "DANGER-1",
+      "type": "dangerous_command",
+      "severity": "high",
+      "file": "scripts\\static_checks.py",
+      "lines": "6",
+      "rationale": "Windows recursive delete",
+      "snippet_hash": 870599695147954490
+    },
+    {
+      "id": "DANGER-2",
+      "type": "dangerous_command",
+      "severity": "high",
+      "file": "scripts\\static_checks.py",
+      "lines": "6",
+      "rationale": "Pipe curl to shell interpreter",
+      "snippet_hash": 870599695147954490
+    },
+    {
+      "id": "DANGER-1",
+      "type": "dangerous_command",
+      "severity": "high",
+      "file": "templates\\EVOLUTION_BACKLOG.md",
+      "lines": "43",
+      "rationale": "Recursive force delete from root",
+      "snippet_hash": 3392332114839067885
+    },
+    {
+      "id": "DANGER-2",
+      "type": "dangerous_command",
+      "severity": "high",
+      "file": "templates\\EVOLUTION_BACKLOG.md",
+      "lines": "43",
+      "rationale": "Recursive force delete",
+      "snippet_hash": 3392332114839067885
+    },
+    {
+      "id": "DANGER-3",
+      "type": "dangerous_command",
+      "severity": "high",
+      "file": "templates\\EVOLUTION_BACKLOG.md",
+      "lines": "44",
+      "rationale": "Pipe curl to shell interpreter",
+      "snippet_hash": -3587736462117608602
+    },
+    {
+      "id": "FM-2",
+      "type": "frontmatter_risk",
+      "severity": "medium",
+      "file": "C:\\Users\\hcai\\.claude\\skills\\review-skill\\SKILL.md",
+      "lines": "1",
+      "rationale": "allowed-tools contains potentially dangerous tools: Bash"
+    }
+  ],
+  "summary": {
+    "dangerous_commands": 14,
+    "suspected_secrets": 0,
+    "frontmatter_risks": 1
+  }
+}

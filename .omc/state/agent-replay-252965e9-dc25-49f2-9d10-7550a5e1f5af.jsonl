@@ -1,0 +1,8 @@
+{"t":0,"agent":"a3fc8bc","agent_type":"unknown","event":"agent_stop","success":true}
+{"t":0,"agent":"system","event":"skill_invoked","skill_name":"oh-my-claudecode:team"}
+{"t":0,"agent":"af47a02","agent_type":"unknown","event":"agent_stop","success":true}
+{"t":0,"agent":"system","event":"skill_invoked","skill_name":"review-skill"}
+{"t":0,"agent":"aadcb52","agent_type":"unknown","event":"agent_stop","success":true}
+{"t":0,"agent":"a670f61","agent_type":"unknown","event":"agent_stop","success":true}
+{"t":0,"agent":"af70e3f","agent_type":"unknown","event":"agent_stop","success":true}
+{"t":0,"agent":"af3e717","agent_type":"unknown","event":"agent_stop","success":true}

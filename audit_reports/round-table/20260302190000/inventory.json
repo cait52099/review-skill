@@ -1,0 +1,95 @@
+{
+  "skill_name": "round-table",
+  "skill_path": "C:\\Users\\hcai\\Downloads\\.claude\\skills\\round-table",
+  "scan_time": "2026-03-02T17:13:03.612033",
+  "files": [
+    {
+      "path": "c:\\Users\\hcai\\Downloads\\.claude\\skills\\round-table\\examples.md",
+      "size": 2695,
+      "mtime": "2026-03-02T09:57:08.306888",
+      "mtime_unix": 1772416628.3068883,
+      "is_binary": false,
+      "summary": "# /round-table 调用示例\n\n## 示例 1：基础调用\n\n```\n/round-table 用PPO+ILR做农业灌溉策略评估\n```\n\n**预期输出结构**：\n```\nround-table/\n└── 20260202-091530-ppo-irrigation/\n    ├── brief.json\n    ├── sources.json\n    └── report.md\n```\n\n---\n\n## 示例 2：带选项调用\n\n```\n/round-table 智能客服大模型落地 --depth=deep --format=markdown\n```\n\n**选项说明**：\n- `--depth=deep` - 深度检索（更多搜索轮次）\n- `--depth=quick` - 快速检索\n- `--format=markdown` - 输出 Markdown 格式\n- `--format=json` - 输出 JSON 格式\n\n---\n\n## 示例 3：完整工作流\n\n### Step 1: 触发\n```\n/round-table 基于 LLM 的代码审查工具\n```\n\n### ...",
+      "relative_path": "examples.md"
+    },
+    {
+      "path": "c:\\Users\\hcai\\Downloads\\.claude\\skills\\round-table\\SKILL.md",
+      "size": 7307,
+      "mtime": "2026-03-02T12:51:08.834766",
+      "mtime_unix": 1772427068.8347664,
+      "is_binary": false,
+      "summary": "---\nname: round-table\ndescription: 圆桌会议 Skill - 多维度外部检索与综合评估报告生成。支持：主agent澄清问题 + 5个subagent并行检索 + 圆桌讨论汇总 + 输出 Go/No-Go 评估报告。可选 --mode=innovate 启用 Innovation Sprint 创新冲刺阶段（Idea Portfolio + Hypothesis Cards + Experiment Roadmap）。\ndisable-model-invocation: true\nargument-hint: \"<topic> [--mode=innovate|standard|strict]\"\n---\n\n# 圆桌会议 Skill：/round-table\n\n## 概述\n\n/round-table 是一个结构化评估 Skill，通过 5 个专业 subagent 并行外部检索，从技术、市场、竞争、风险、交付 5 个维度收集证据，最终生成综合评估报告（Go/No-Go）。\n\n## 输出产物\n\n所有输出写入 `./round-table/<timestamp...",
+      "relative_path": "SKILL.md"
+    },
+    {
+      "path": "c:\\Users\\hcai\\Downloads\\.claude\\skills\\round-table\\docs\\INNOVATION_PLAYBOOK.md",
+      "size": 3743,
+      "mtime": "2026-03-02T12:48:33.137953",
+      "mtime_unix": 1772426913.1379528,
+      "is_binary": false,
+      "summary": "# Innovation Playbook\n\n## 概述\n\nInnovation Sprint 是 round-table skill v0.3 新增的创新冲刺阶段，位于标准 5 维度检索之后。它使用结构化框架生成、筛选并验证创新建议，最终输出可执行的假设卡。\n\n## 创新框架库\n\n### 1. SCAMPER\n\n| 字母 | 问题 | 应用示例 |\n|------|------|----------|\n| **S**ubstitute | 能用什么替代？ | 用强化学习替代规则引擎 |\n| **C**ombine | 能与什么组合？ | PPO + ILR 组合策略 |\n| **A**dapt | 如何适配？ | 农业场景适配灌溉优化 |\n| **M**odify | 如何改进？ | 修改奖励函数设计 |\n| **P**ut to other uses | 其他用途？ | 灌溉模型用于排水 |\n| **E**liminate | 能消除什么？ | 消除人工标注需求 |\n| **R**everse | 能反转什么？ | 反转探索/利用顺序 |\n\n### 2. TRIZ 矛盾矩阵\n\n| ...",
+      "relative_path": "docs\\INNOVATION_PLAYBOOK.md"
+    },
+    {
+      "path": "c:\\Users\\hcai\\Downloads\\.claude\\skills\\round-table\\references\\evidence_card_schema.json",
+      "size": 2220,
+      "mtime": "2026-03-02T09:56:47.463077",
+      "mtime_unix": 1772416607.4630766,
+      "is_binary": false,
+      "summary": "{\n  \"$schema\": \"http://json-schema.org/draft-07/schema#\",\n  \"title\": \"Evidence Card Schema\",\n  \"description\": \"Round table subagent output schema for evidence cards\",\n  \"type\": \"object\",\n  \"required\": [\"dimension\", \"topic\", \"findings\", \"summary\"],\n  \"properties\": {\n    \"dimension\": {\n      \"type\": \"string\",\n      \"enum\": [\"tech\", \"market\", \"competition\", \"risk\", \"delivery\"],\n      \"description\": \"评估维度\"\n    },\n    \"topic\": {\n      \"type\": \"string\",\n      \"description\": \"评估主题\"\n    },\n    \"findings...",
+      "relative_path": "references\\evidence_card_schema.json"
+    },
+    {
+      "path": "c:\\Users\\hcai\\Downloads\\.claude\\skills\\round-table\\references\\report_template.md",
+      "size": 2768,
+      "mtime": "2026-03-02T12:51:39.267024",
+      "mtime_unix": 1772427099.2670243,
+      "is_binary": false,
+      "summary": "# 评估报告模板\n\n## 报告结构\n\n```\n# <主题> 评估报告\n\n## 1. 执行摘要 (Executive Summary)\n- 结论：Go / No-Go / Conditional\n- 核心发现：3-5 条要点\n- 建议：下一步行动\n\n## 2. 评估概览 (Assessment Overview)\n- 评估日期\n- 评估主题\n- 评估方法\n- 数据来源\n\n## 3. 维度评分 (Dimension Scores)\n\n### 3.1 Desirability (需求/吸引力)\n- 评分: X/5\n- 核心发现\n- 证据来源\n\n### 3.2 Feasibility (技术可行性)\n- 评分: X/5\n- 核心发现\n- 证据来源\n\n### 3.3 Viability (商业可行性)\n- 评分: X/5\n- 核心发现\n- 证据来源\n\n### 3.4 Risk (风险控制)\n- 评分: X/5\n- 核心发现\n- 证据来源\n\n### 3.5 Differentiation (差异化)\n- 评分: X/5\n- 核心发现\n- 证据来源\n\n### 3.6 Cost (成本/资源)\n- 评...",
+      "relative_path": "references\\report_template.md"
+    },
+    {
+      "path": "c:\\Users\\hcai\\Downloads\\.claude\\skills\\round-table\\references\\rubric.md",
+      "size": 3209,
+      "mtime": "2026-03-02T09:56:22.195580",
+      "mtime_unix": 1772416582.1955795,
+      "is_binary": false,
+      "summary": "# 评分维度说明 (Rubric)\n\n## 评分体系\n\n每个维度采用 1-5 分评分：\n\n| 分值 | 含义 |\n|------|------|\n| 5 | 优秀 - 显著优势，高度确定 |\n| 4 | 良好 - 有优势，基本确定 |\n| 3 | 中等 - 持平，不确定 |\n| 2 | 较差 - 存在劣势 |\n| 1 | 差 - 重大劣势或风险 |\n\n## 评分维度\n\n### 1. Desirability（需求/吸引力）- 权重 20%\n\n**定义**：目标用户/市场对该解决方案的真实需求程度\n\n**评估标准**：\n- 5分：明确的刚性需求，有付费意愿，市场规模大\n- 4分：需求明确，有潜在付费用户，市场中等\n- 3分：需求存在但不强烈，市场较小\n- 2分：需求模糊，用户付费意愿低\n- 1分：无明显需求或需求已饱和\n\n**常见证据**：\n- 用户调研数据\n- 市场规模数据（TAM/SAM/SOM）\n- 竞品验证\n- 行业趋势\n\n---\n\n### 2. Feasibility（技术可行性）- 权重 20%\n\n**定义**：当前技术能力能否实现该解决方案\n\n**评估标准**：\n- 5分：...",
+      "relative_path": "references\\rubric.md"
+    },
+    {
+      "path": "c:\\Users\\hcai\\Downloads\\.claude\\skills\\round-table\\templates\\HYPOTHESIS_CARD.md",
+      "size": 3591,
+      "mtime": "2026-03-02T12:49:40.222698",
+      "mtime_unix": 1772426980.2226985,
+      "is_binary": false,
+      "summary": "# Hypothesis Card Template\n\n## 假设卡 #1\n\n### Hypothesis (假设)\n\n> **IF** [采取某行动] **THEN** [预期结果] **BECAUSE** [理论依据]\n\n| 字段 | 内容 |\n|------|------|\n| 假设陈述 |      |\n| 理论依据 |      |\n\n### MVE (Minimum Viable Experiment)\n\n| 字段 | 内容 |\n|------|------|\n| 实验名称 |      |\n| 实验设计 |      |\n| 实验组 |      |\n| 对照组 |      |\n| 时长 |      |\n| 样本量 |      |\n\n### Metrics (验收指标)\n\n| 指标 | 目标值 | 测量方法 |\n|------|--------|----------|\n|      |        |          |\n|      |        |          |\n\n### Failure Criteria (失败判据)\n\n| 条件 | 阈值 |\n...",
+      "relative_path": "templates\\HYPOTHESIS_CARD.md"
+    },
+    {
+      "path": "c:\\Users\\hcai\\Downloads\\.claude\\skills\\round-table\\templates\\INNOVATION_PORTFOLIO.md",
+      "size": 2091,
+      "mtime": "2026-03-02T12:49:11.857135",
+      "mtime_unix": 1772426951.857135,
+      "is_binary": false,
+      "summary": "# Innovation Portfolio Template\n\n## Idea Portfolio\n\n### 创新主题 (Innovation Themes)\n\n列出识别出的核心创新主题，每个主题用一句话概括。\n\n| # | Theme | 来源框架 |\n|---|-------|----------|\n| 1 |       |          |\n| 2 |       |          |\n| 3 |       |          |\n\n### Idea Portfolio (点子组合)\n\n至少 9 个点子，按 N×F×I 打分排序。\n\n| # | Idea | N | F | I | Score | 框架 |\n|---|------|---|---|---|-------|------|\n| 1 |      |   |   |   |       |      |\n| 2 |      |   |   |   |       |      |\n| 3 |      |   |   |   |       |      |\n| 4 |      |   |   | ...",
+      "relative_path": "templates\\INNOVATION_PORTFOLIO.md"
+    }
+  ],
+  "frontmatter": {
+    "name": "round-table",
+    "description": "圆桌会议 Skill - 多维度外部检索与综合评估报告生成。支持：主agent澄清问题 + 5个subagent并行检索 + 圆桌讨论汇总 + 输出 Go/No-Go 评估报告。可选 --mode=innovate 启用 Innovation Sprint 创新冲刺阶段（Idea Portfolio + Hypothesis Cards + Experiment Roadmap）。",
+    "argument-hint": "<topic> [--mode=innovate|standard|strict]",
+    "disable-model-invocation": "true",
+    "allowed-tools": null,
+    "raw_frontmatter": "name: round-table\ndescription: 圆桌会议 Skill - 多维度外部检索与综合评估报告生成。支持：主agent澄清问题 + 5个subagent并行检索 + 圆桌讨论汇总 + 输出 Go/No-Go 评估报告。可选 --mode=innovate 启用 Innovation Sprint 创新冲刺阶段（Idea Portfolio + Hypothesis Cards + Experiment Roadmap）。\ndisable-model-invocation: true\nargument-hint: \"<topic> [--mode=innovate|standard|strict]\""
+  },
+  "summary": {
+    "total_files": 8,
+    "total_size": 27624,
+    "file_types": {
+      ".md": 7,
+      ".json": 1
+    }
+  }
+}

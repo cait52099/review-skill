@@ -1,0 +1,96 @@
+{
+  "skill_name": "round-table",
+  "skill_path": "/Users/caihongwei/.claude/skills/round-table",
+  "scan_time": "2026-03-02T19:38:07.698253",
+  "files": [
+    {
+      "path": "/Users/caihongwei/.claude/skills/round-table/examples.md",
+      "size": 15673,
+      "mtime": "2026-03-02T17:07:48",
+      "mtime_unix": 1772442468.0,
+      "is_binary": false,
+      "summary": "# /round-table 调用示例\n\n## 示例 1：基础调用\n\n```\n/round-table 用PPO+ILR做农业灌溉策略评估\n```\n\n**预期输出结构**：\n```\nround-table/\n└── 20260202-091530-ppo-irrigation/\n    ├── brief.json\n    ├── sources.json\n    └── report.md\n```\n\n---\n\n## 示例 2：带澄清的调用\n\n```\n/round-table 智能客服大模型落地\n```\n\n主 Agent 可能会先询问澄清问题，例如：\n- 目标用户是个人开发者还是企业团队？\n- 主要编程语言是什么？\n- 需要支持哪些代码审查场景？\n\n---\n\n## 示例 3：完整工作流\n\n### Step 1: 触发\n```\n/round-table 基于 LLM 的代码审查工具\n```\n\n### Step 2: 澄清（如有需要）\n主 Agent 可能询问：\n1. 目标用户是个人开发者还是企业团队？\n2. 主要编程语言是什么？\n3. 需要支持哪些代码审查场景？\n\n### Step 3:...",
+      "relative_path": "examples.md"
+    },
+    {
+      "path": "/Users/caihongwei/.claude/skills/round-table/SKILL.md",
+      "size": 11136,
+      "mtime": "2026-03-02T17:27:20",
+      "mtime_unix": 1772443640.0,
+      "is_binary": false,
+      "summary": "---\nname: round-table\ndescription: 圆桌会议 Skill - 多维度外部检索与综合评估报告生成。支持：主agent澄清问题 + 5个subagent并行检索 + 圆桌讨论汇总 + 输出 Go/No-Go 评估报告。\ndisable-model-invocation: true\nargument-hint: \"<topic>\"\nallowed-tools: null\n---\n\n# 圆桌会议 Skill：/round-table\n\n## 概述\n\n/round-table 是一个结构化评估 Skill，通过 5 个专业 subagent 并行外部检索，从技术、市场、竞争、风险、交付 5 个维度收集证据，最终生成综合评估报告（Go/No-Go）。\n\n## 输出产物\n\n所有输出写入 `./round-table/<timestamp>-<slug>/` 目录：\n- `brief.json` - 评估主题摘要（含 assumptions）\n- `sources.json` - 所有 subagent 的证据来源汇总\n- `claims.json` - 结构化 cl...",
+      "relative_path": "SKILL.md"
+    },
+    {
+      "path": "/Users/caihongwei/.claude/skills/round-table/tools/smoke_test.ps1",
+      "size": 6397,
+      "mtime": "2026-03-02T17:28:42",
+      "mtime_unix": 1772443722.0,
+      "is_binary": false,
+      "summary": "# Round Table Smoke Test Script\n# Validates round-table agent configuration\n\nparam(\n    [string]$AgentsDir = \"C:\\Users\\hcai\\.claude\\agents\",\n    [string]$SchemaPath = \"C:\\Users\\hcai\\.claude\\skills\\round-table\\references\\evidence_card_schema.json\",\n    [string]$PrimaryPath = \"C:\\Users\\hcai\\.claude\\skills\\round-table\",\n    [string]$SecondaryPath = \"C:\\Users\\hcai\\Downloads\\.claude\\skills\\round-table\"\n)\n\n$ErrorActionPreference = \"Continue\"\n$exitCode = 0\n\n# Expected agents and their YAML names\n$Expec...",
+      "relative_path": "tools/smoke_test.ps1"
+    },
+    {
+      "path": "/Users/caihongwei/.claude/skills/round-table/references/decision_matrix_template.md",
+      "size": 3580,
+      "mtime": "2026-03-02T11:31:26",
+      "mtime_unix": 1772422286.0,
+      "is_binary": false,
+      "summary": "# Decision Matrix Template\n\n## 概述\n\nDecision Matrix 用于系统化评估方案/决策的多个维度，提供清晰的评分和对比框架。\n\n## 模板结构\n\n```json\n{\n  \"decision_matrix\": {\n    \"version\": \"1.1\",\n    \"topic\": \"<评估主题>\",\n    \"options\": [\n      {\n        \"id\": \"OPT1\",\n        \"name\": \"方案名称\",\n        \"description\": \"方案描述\"\n      }\n    ],\n    \"criteria\": [\n      {\n        \"id\": \"C1\",\n        \"name\": \"Desirability\",\n        \"weight\": 0.20,\n        \"description\": \"需求/吸引力\"\n      }\n    ],\n    \"evaluations\": [\n      {\n        \"option_id\": \"OPT1\",\n      ...",
+      "relative_path": "references/decision_matrix_template.md"
+    },
+    {
+      "path": "/Users/caihongwei/.claude/skills/round-table/references/assumption_log_template.md",
+      "size": 2846,
+      "mtime": "2026-03-02T11:30:40",
+      "mtime_unix": 1772422240.0,
+      "is_binary": false,
+      "summary": "# Assumption Log Template\n\n## 概述\n\nAssumption Log 用于记录评估过程中的假设、推断和未经验证的观点，确保决策的透明度。\n\n## 模板结构\n\n```json\n{\n  \"assumption_log\": {\n    \"version\": \"1.1\",\n    \"topic\": \"<评估主题>\",\n    \"generated_at\": \"YYYY-MM-DDTHH:MM:SSZ\",\n    \"assumptions\": [\n      {\n        \"id\": \"A1\",\n        \"category\": \"technical|market|risk|delivery\",\n        \"statement\": \"假设内容\",\n        \"confidence\": \"high|medium|low\",\n        \"evidence_required\": [\"需要的证据1\", \"需要的证据2\"],\n        \"validated\": true|false,\n        \"validation_notes\": \"...",
+      "relative_path": "references/assumption_log_template.md"
+    },
+    {
+      "path": "/Users/caihongwei/.claude/skills/round-table/references/evidence_card_schema.json",
+      "size": 2220,
+      "mtime": "2026-03-02T10:59:18",
+      "mtime_unix": 1772420358.0,
+      "is_binary": false,
+      "summary": "{\n  \"$schema\": \"http://json-schema.org/draft-07/schema#\",\n  \"title\": \"Evidence Card Schema\",\n  \"description\": \"Round table subagent output schema for evidence cards\",\n  \"type\": \"object\",\n  \"required\": [\"dimension\", \"topic\", \"findings\", \"summary\"],\n  \"properties\": {\n    \"dimension\": {\n      \"type\": \"string\",\n      \"enum\": [\"tech\", \"market\", \"competition\", \"risk\", \"delivery\"],\n      \"description\": \"评估维度\"\n    },\n    \"topic\": {\n      \"type\": \"string\",\n      \"description\": \"评估主题\"\n    },\n    \"findings...",
+      "relative_path": "references/evidence_card_schema.json"
+    },
+    {
+      "path": "/Users/caihongwei/.claude/skills/round-table/references/report_template.md",
+      "size": 1729,
+      "mtime": "2026-03-02T10:59:18",
+      "mtime_unix": 1772420358.0,
+      "is_binary": false,
+      "summary": "# 评估报告模板\n\n## 报告结构\n\n```\n# <主题> 评估报告\n\n## 1. 执行摘要 (Executive Summary)\n- 结论：Go / No-Go / Conditional\n- 核心发现：3-5 条要点\n- 建议：下一步行动\n\n## 2. 评估概览 (Assessment Overview)\n- 评估日期\n- 评估主题\n- 评估方法\n- 数据来源\n\n## 3. 维度评分 (Dimension Scores)\n\n### 3.1 Desirability (需求/吸引力)\n- 评分: X/5\n- 核心发现\n- 证据来源\n\n### 3.2 Feasibility (技术可行性)\n- 评分: X/5\n- 核心发现\n- 证据来源\n\n### 3.3 Viability (商业可行性)\n- 评分: X/5\n- 核心发现\n- 证据来源\n\n### 3.4 Risk (风险控制)\n- 评分: X/5\n- 核心发现\n- 证据来源\n\n### 3.5 Differentiation (差异化)\n- 评分: X/5\n- 核心发现\n- 证据来源\n\n### 3.6 Cost (成本/资源)\n- 评...",
+      "relative_path": "references/report_template.md"
+    },
+    {
+      "path": "/Users/caihongwei/.claude/skills/round-table/references/rubric.md",
+      "size": 3824,
+      "mtime": "2026-03-02T11:31:44",
+      "mtime_unix": 1772422304.0,
+      "is_binary": false,
+      "summary": "# 评分维度说明 (Rubric) v1.1\n\n## 评分体系\n\n每个维度采用 1-5 分评分：\n\n| 分值 | 含义 |\n|------|------|\n| 5 | 优秀 - 显著优势，高度确定 |\n| 4 | 良好 - 有优势，基本确定 |\n| 3 | 中等 - 持平，不确定 |\n| 2 | 较差 - 存在劣势 |\n| 1 | 差 - 重大劣势或风险 |\n\n---\n\n## Evidence Gate（证据门槛）\n\n### 规则 1：每条结论 >= 2 独立来源\n\n- **通过**：>= 2 个独立来源 → 标记为 `Evidence`\n- **不通过**：< 2 个来源 → 标记为 `Hypothesis`\n\n### 规则 2：每组至少 1 条反证/对立观点\n\n- 每个 claims 组必须包含 `counter_evidence`\n- 如果无反证，需明确说明原因\n\n### 证据类型标注\n\n| 标注 | 含义 | 要求 |\n|------|------|------|\n| `Evidence` | 有充分证据 | >= 2 独立来源 |\n| `Hypothesis` | 假设/推断...",
+      "relative_path": "references/rubric.md"
+    }
+  ],
+  "frontmatter": {
+    "name": "round-table",
+    "description": "圆桌会议 Skill - 多维度外部检索与综合评估报告生成。支持：主agent澄清问题 + 5个subagent并行检索 + 圆桌讨论汇总 + 输出 Go/No-Go 评估报告。",
+    "argument-hint": "<topic>",
+    "disable-model-invocation": "true",
+    "allowed-tools": "null",
+    "raw_frontmatter": "name: round-table\ndescription: 圆桌会议 Skill - 多维度外部检索与综合评估报告生成。支持：主agent澄清问题 + 5个subagent并行检索 + 圆桌讨论汇总 + 输出 Go/No-Go 评估报告。\ndisable-model-invocation: true\nargument-hint: \"<topic>\"\nallowed-tools: null"
+  },
+  "summary": {
+    "total_files": 8,
+    "total_size": 47405,
+    "file_types": {
+      ".md": 6,
+      ".ps1": 1,
+      ".json": 1
+    }
+  }
+}

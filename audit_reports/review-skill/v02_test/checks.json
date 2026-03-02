@@ -1,0 +1,102 @@
+{
+  "skill_name": "review-skill",
+  "skill_path": "C:\\Users\\hcai\\.claude\\skills\\review-skill",
+  "scan_time": "2026-03-02T12:36:50.791836",
+  "total_findings": 10,
+  "findings": [
+    {
+      "id": "DANGER-1",
+      "type": "dangerous_command",
+      "severity": "high",
+      "file": "audit_reports\\review-skill\\20260302_120018\\inventory.json",
+      "lines": "39",
+      "rationale": "Windows recursive delete",
+      "snippet_hash": -521780803986109349
+    },
+    {
+      "id": "DANGER-2",
+      "type": "dangerous_command",
+      "severity": "high",
+      "file": "audit_reports\\review-skill\\20260302_120018\\inventory.json",
+      "lines": "39",
+      "rationale": "Pipe curl to shell interpreter",
+      "snippet_hash": -521780803986109349
+    },
+    {
+      "id": "DANGER-1",
+      "type": "dangerous_command",
+      "severity": "high",
+      "file": "audit_reports\\review-skill\\v02_test\\inventory.json",
+      "lines": "111",
+      "rationale": "Windows recursive delete",
+      "snippet_hash": -521780803986109349
+    },
+    {
+      "id": "DANGER-2",
+      "type": "dangerous_command",
+      "severity": "high",
+      "file": "audit_reports\\review-skill\\v02_test\\inventory.json",
+      "lines": "111",
+      "rationale": "Pipe curl to shell interpreter",
+      "snippet_hash": -521780803986109349
+    },
+    {
+      "id": "DANGER-1",
+      "type": "dangerous_command",
+      "severity": "high",
+      "file": "scripts\\static_checks.py",
+      "lines": "6",
+      "rationale": "Windows recursive delete",
+      "snippet_hash": -1536342552358832745
+    },
+    {
+      "id": "DANGER-2",
+      "type": "dangerous_command",
+      "severity": "high",
+      "file": "scripts\\static_checks.py",
+      "lines": "6",
+      "rationale": "Pipe curl to shell interpreter",
+      "snippet_hash": -1536342552358832745
+    },
+    {
+      "id": "DANGER-1",
+      "type": "dangerous_command",
+      "severity": "high",
+      "file": "templates\\EVOLUTION_BACKLOG.md",
+      "lines": "43",
+      "rationale": "Recursive force delete from root",
+      "snippet_hash": -8150051052123060229
+    },
+    {
+      "id": "DANGER-2",
+      "type": "dangerous_command",
+      "severity": "high",
+      "file": "templates\\EVOLUTION_BACKLOG.md",
+      "lines": "43",
+      "rationale": "Recursive force delete",
+      "snippet_hash": -8150051052123060229
+    },
+    {
+      "id": "DANGER-3",
+      "type": "dangerous_command",
+      "severity": "high",
+      "file": "templates\\EVOLUTION_BACKLOG.md",
+      "lines": "44",
+      "rationale": "Pipe curl to shell interpreter",
+      "snippet_hash": -2080998926517236585
+    },
+    {
+      "id": "FM-2",
+      "type": "frontmatter_risk",
+      "severity": "medium",
+      "file": "C:\\Users\\hcai\\.claude\\skills\\review-skill\\SKILL.md",
+      "lines": "1",
+      "rationale": "allowed-tools contains potentially dangerous tools: Bash"
+    }
+  ],
+  "summary": {
+    "dangerous_commands": 9,
+    "suspected_secrets": 0,
+    "frontmatter_risks": 1
+  }
+}

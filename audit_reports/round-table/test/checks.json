@@ -1,0 +1,21 @@
+{
+  "skill_name": "round-table",
+  "skill_path": "C:\\Users\\hcai\\.claude\\skills\\round-table",
+  "scan_time": "2026-03-02T13:11:42.571417",
+  "total_findings": 1,
+  "findings": [
+    {
+      "id": "FM-1",
+      "type": "frontmatter_risk",
+      "severity": "medium",
+      "file": "C:\\Users\\hcai\\.claude\\skills\\round-table\\SKILL.md",
+      "lines": "1",
+      "rationale": "disable-model-invocation is not set to true - skill may invoke AI models unexpectedly"
+    }
+  ],
+  "summary": {
+    "dangerous_commands": 0,
+    "suspected_secrets": 0,
+    "frontmatter_risks": 1
+  }
+}

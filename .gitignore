@@ -1,0 +1,21 @@
+# Audit reports (generated)
+audit_reports/
+audits/
+
+# Python cache
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+*.swp
+
+# OMC state
+.omc/
+
+# Temp
+temp/
+tmp/
+*.log

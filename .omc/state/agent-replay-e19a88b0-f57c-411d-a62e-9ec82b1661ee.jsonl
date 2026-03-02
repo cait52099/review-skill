@@ -1,0 +1,6 @@
+{"t":0,"agent":"ae950a4","agent_type":"unknown","event":"agent_stop","success":true}
+{"t":0,"agent":"system","event":"skill_invoked","skill_name":"oh-my-claudecode:team"}
+{"t":0,"agent":"af0314b","agent_type":"deep-executor","event":"agent_start","parent_mode":"none"}
+{"t":0,"agent":"af0314b","agent_type":"deep-executor","event":"agent_stop","success":true,"duration_ms":1415457}
+{"t":0,"agent":"a45cdce","agent_type":"unknown","event":"agent_stop","success":true}
+{"t":0,"agent":"system","event":"skill_invoked","skill_name":"oh-my-claudecode:ultraqa"}

@@ -1,0 +1,7 @@
+{
+  "tool_name": "Bash",
+  "tool_input_preview": "{\"command\":\"cd ~/.cccal && node dist/bin/cccal.js --help 2>&1\",\"description\":\"Verify cccal CLI commands\"}",
+  "error": "Exit code 1\nUnknown command: --help\n\ncccal - macOS Claude Code Task Scheduler\n\nUsage:\n  cccal add \"<schedule>\" <command>           Add a new job\n  cccal list                                  List all jobs\n  cccal run --job <id>                        Run a job manually\n  cccal tick                                  Check and run due jobs\n  cccal install-launchd                       Install launchd agent\n  cccal uninstall-launchd                     Uninstall launchd agent\n  cccal delete <id>    ...",
+  "timestamp": "2026-03-02T14:06:51.117Z",
+  "retry_count": 1
+}

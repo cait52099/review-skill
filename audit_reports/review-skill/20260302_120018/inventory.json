@@ -1,0 +1,68 @@
+{
+  "skill_name": "review-skill",
+  "skill_path": "C:\\Users\\hcai\\.claude\\skills\\review-skill",
+  "scan_time": "2026-03-02T12:00:18.574803",
+  "files": [
+    {
+      "path": "C:\\Users\\hcai\\.claude\\skills\\review-skill\\SKILL.md",
+      "size": 2386,
+      "mtime": "2026-03-02T11:55:48.778752",
+      "mtime_unix": 1772423748.7787523,
+      "is_binary": false,
+      "summary": "---\nname: review-skill\ndescription: Read-only audit tool for Claude Code skills - generates structured audit reports with findings and fix suggestions\nargument-hint: <skill-path|skill-name> [--deep]\ndisable-model-invocation: true\nallowed-tools: Read, Grep, Glob, Bash\n---\n\n# review-skill\n\nRead-only audit tool for Claude Code skills. Generates structured audit reports with findings, fix suggestions, and evidence packages.\n\n## Usage\n\n```\n/review-skill <skill-path|skill-name> [--deep]\n```\n\n### Argum...",
+      "relative_path": "SKILL.md"
+    },
+    {
+      "path": "C:\\Users\\hcai\\.claude\\skills\\review-skill\\docs\\RUBRIC.md",
+      "size": 3003,
+      "mtime": "2026-03-02T11:58:22.095424",
+      "mtime_unix": 1772423902.0954244,
+      "is_binary": false,
+      "summary": "# review-skill Smoke Test Rubric\n\n## Overview\n\nThis document provides smoke test instructions for validating the review-skill installation.\n\n## Smoke Test Procedure\n\n### 1. Self-Audit Test\n\nRun the review-skill against itself to verify functionality:\n\n```bash\n# Navigate to review-skill scripts directory\ncd C:/Users/hcai/.claude/skills/review-skill/scripts\n\n# Run scan_skill.py\npython scan_skill.py review-skill\n\n# Run static_checks.py\npython static_checks.py C:/Users/hcai/.claude/skills/review-ski...",
+      "relative_path": "docs\\RUBRIC.md"
+    },
+    {
+      "path": "C:\\Users\\hcai\\.claude\\skills\\review-skill\\scripts\\scan_skill.py",
+      "size": 8783,
+      "mtime": "2026-03-02T11:56:40.793729",
+      "mtime_unix": 1772423800.793729,
+      "is_binary": false,
+      "summary": "#!/usr/bin/env python3\n\"\"\"\nscan_skill.py - Skill Scanner for review-skill\n\nScans a Claude Code skill directory and generates inventory.json with:\n- File listing with size, mtime\n- Key file summaries\n- Frontmatter parsing results\n\nUsage:\n    python scan_skill.py <skill-path|skill-name> [output-dir]\n\nExamples:\n    python scan_skill.py review-skill\n    python scan_skill.py /path/to/skill\n    python scan_skill.py team ./audit_reports\n\"\"\"\n\nimport os\nimport sys\nimport json\nimport re\nimport stat\nfrom d...",
+      "relative_path": "scripts\\scan_skill.py"
+    },
+    {
+      "path": "C:\\Users\\hcai\\.claude\\skills\\review-skill\\scripts\\static_checks.py",
+      "size": 12586,
+      "mtime": "2026-03-02T11:57:45.644528",
+      "mtime_unix": 1772423865.6445284,
+      "is_binary": false,
+      "summary": "#!/usr/bin/env python3\n\"\"\"\nstatic_checks.py - Static Security Checks for review-skill\n\nPerforms static analysis on a Claude Code skill to detect:\n- Dangerous command patterns (rm -rf, del /s, curl | sh, etc.)\n- Suspected secrets (tokens, keys, passwords) - marks type + file + line only\n- Frontmatter risks (allowed-tools too broad, missing disable-model-invocation, etc.)\n\nOutput: checks.json with findings array\n\nUsage:\n    python static_checks.py <skill-path> [output-dir]\n\nExamples:\n    python st...",
+      "relative_path": "scripts\\static_checks.py"
+    },
+    {
+      "path": "C:\\Users\\hcai\\.claude\\skills\\review-skill\\templates\\REPORT_TEMPLATE.md",
+      "size": 1267,
+      "mtime": "2026-03-02T11:58:06.992694",
+      "mtime_unix": 1772423886.992694,
+      "is_binary": false,
+      "summary": "# Skill Audit Report Template\n\n## Summary\n\n| Field | Value |\n|-------|-------|\n| **Skill Name** | {skill_name} |\n| **Audit Date** | {audit_date} |\n| **Overall Score** | {overall_score}/10 |\n| **Auditor** | review-skill v1.0 |\n\n## Scorecard\n\n| Dimension | Score (1-10) | Notes |\n|-----------|-------------|-------|\n| Documentation | {doc_score} | {doc_notes} |\n| Security | {security_score} | {security_notes} |\n| Code Quality | {quality_score} | {quality_notes} |\n| Compliance | {compliance_score} | ...",
+      "relative_path": "templates\\REPORT_TEMPLATE.md"
+    }
+  ],
+  "frontmatter": {
+    "name": "review-skill",
+    "description": "Read-only audit tool for Claude Code skills - generates structured audit reports with findings and fix suggestions",
+    "argument-hint": "<skill-path|skill-name> [--deep]",
+    "disable-model-invocation": "true",
+    "allowed-tools": "Read, Grep, Glob, Bash",
+    "raw_frontmatter": "name: review-skill\ndescription: Read-only audit tool for Claude Code skills - generates structured audit reports with findings and fix suggestions\nargument-hint: <skill-path|skill-name> [--deep]\ndisable-model-invocation: true\nallowed-tools: Read, Grep, Glob, Bash"
+  },
+  "summary": {
+    "total_files": 5,
+    "total_size": 28025,
+    "file_types": {
+      ".md": 3,
+      ".py": 2
+    }
+  }
+}

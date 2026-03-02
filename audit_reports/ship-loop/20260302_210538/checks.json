@@ -1,0 +1,39 @@
+{
+  "skill_name": "ship-loop",
+  "skill_path": "/Users/caihongwei/.claude/skills/ship-loop",
+  "scan_time": "2026-03-02T21:05:43.688283",
+  "doc_danger_mode": "info",
+  "total_findings": 3,
+  "findings": [
+    {
+      "id": "FM-1",
+      "type": "frontmatter_risk",
+      "severity": "medium",
+      "file": "/Users/caihongwei/.claude/skills/ship-loop/SKILL.md",
+      "lines": "1",
+      "rationale": "disable-model-invocation is not set to true - skill may invoke AI models unexpectedly"
+    },
+    {
+      "id": "FM-2",
+      "type": "frontmatter_risk",
+      "severity": "medium",
+      "file": "/Users/caihongwei/.claude/skills/ship-loop/SKILL.md",
+      "lines": "1",
+      "rationale": "allowed-tools contains potentially dangerous tools: Write, Edit"
+    },
+    {
+      "id": "FM-3",
+      "type": "frontmatter_risk",
+      "severity": "low",
+      "file": "/Users/caihongwei/.claude/skills/ship-loop/SKILL.md",
+      "lines": "1",
+      "rationale": "allowed-tools has 13 tools - consider restricting to minimal required set"
+    }
+  ],
+  "summary": {
+    "dangerous_commands": 0,
+    "doc_examples": 0,
+    "suspected_secrets": 0,
+    "frontmatter_risks": 3
+  }
+}
